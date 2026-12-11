@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Вивчення англійської</title>
+    <link rel="stylesheet" href="./src/styles/reset.css">
+    <link rel="stylesheet" href="./src/styles/main.css">
+    <link rel="stylesheet" href="./src/styles/adaptive.css">
+</head>
+<body>
+    <main class="app">
+        <aside class="difficulty">
+            <h2 class="difficulty__title">Рівень складності</h2>
+            <label class="difficulty__option">
+                <input type="radio" name="difficulty" value="beginner" checked>
+                Початковий
+            </label>
+            <label class="difficulty__option">
+                <input type="radio" name="difficulty" value="intermediate">
+                Середній
+            </label>
+            <label class="difficulty__option">
+                <input type="radio" name="difficulty" value="advanced">
+                Високий
+            </label>
+        </aside>
+        <section class="trainer">
+            <button class="card" type="button">
+                <span class="card__word">Завантаження...</span>
+                <span class="card__hint"></span>
+            </button>
+            <div class="steps">
+                <button class="steps__btn steps__btn--prev" type="button" aria-label="Попередня картка">&larr;</button>
+                <p class="steps__counter">0/10</p>
+                <button class="steps__btn steps__btn--next" type="button" aria-label="Наступна картка">&rarr;</button>
+            </div>
+            <div class="translation">
+                <input class="translation__input" type="text" placeholder="Введіть переклад" maxlength="30" autocomplete="off" aria-label="Переклад слова">
+                <p class="translation__error"></p>
+            </div>
+
+            <div class="stats">
+                <h2 class="stats__title">Статистика</h2>
+                <div class="stats__row">
+                    <p class="stats__item stats__item--correct">Вірно <span class="stats__value">0</span></p>
+                    <p class="stats__item stats__item--wrong">Невірно <span class="stats__value">0</span></p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <div class="modal">
+        <div class="modal__content" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+            <h2 class="modal__title" id="modal-title">Ваш рівень знань</h2>
+            <p class="modal__level"></p>
+            <p class="modal__result"></p>
+            <button class="modal__btn" type="button">Спробувати ще</button>
+        </div>
+    </div>
+    <script src="./src/scripts/jquery.min.js" defer></script>
+    <script src="./src/scripts/index.js" defer></script>
+</body>
+</html>

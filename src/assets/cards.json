@@ -1,0 +1,59 @@
+{
+  "beginner": [
+    { "word": "always", "translations": ["завжди"] },
+    { "word": "house", "translations": ["будинок", "дім"] },
+    { "word": "water", "translations": ["вода"] },
+    { "word": "friend", "translations": ["друг", "подруга"] },
+    { "word": "book", "translations": ["книга", "книжка"] },
+    { "word": "happy", "translations": ["щасливий", "радісний"] },
+    { "word": "window", "translations": ["вікно"] },
+    { "word": "apple", "translations": ["яблуко"] },
+    { "word": "morning", "translations": ["ранок"] },
+    { "word": "bread", "translations": ["хліб"] },
+    { "word": "cat", "translations": ["кіт", "кішка"] },
+    { "word": "school", "translations": ["школа"] }
+  ],
+  "intermediate": [
+    { "word": "journey", "translations": ["подорож", "поїздка"] },
+    { "word": "knowledge", "translations": ["знання"] },
+    {
+      "word": "improve",
+      "translations": ["покращувати", "покращити", "поліпшувати", "поліпшити"]
+    },
+    { "word": "choice", "translations": ["вибір"] },
+    { "word": "reliable", "translations": ["надійний"] },
+    {
+      "word": "environment",
+      "translations": ["середовище", "навколишнє середовище"]
+    },
+    { "word": "achieve", "translations": ["досягати", "досягти"] },
+    { "word": "available", "translations": ["доступний", "наявний"] },
+    { "word": "expensive", "translations": ["дорогий"] },
+    { "word": "advice", "translations": ["порада", "рада"] },
+    { "word": "weather", "translations": ["погода"] },
+    { "word": "borrow", "translations": ["позичати", "позичити"] }
+  ],
+  "advanced": [
+    { "word": "ambiguous", "translations": ["неоднозначний", "двозначний"] },
+    { "word": "reluctant", "translations": ["неохочий"] },
+    { "word": "inevitable", "translations": ["неминучий", "невідворотний"] },
+    {
+      "word": "thorough",
+      "translations": ["ретельний", "ґрунтовний", "докладний"]
+    },
+    { "word": "consequence", "translations": ["наслідок"] },
+    {
+      "word": "overwhelming",
+      "translations": ["приголомшливий", "переважний"]
+    },
+    { "word": "sustainable", "translations": ["сталий", "стійкий"] },
+    { "word": "acknowledge", "translations": ["визнавати", "визнати"] },
+    { "word": "deteriorate", "translations": ["погіршуватися", "погіршитися"] },
+    { "word": "scarce", "translations": ["дефіцитний", "рідкісний"] },
+    {
+      "word": "reveal",
+      "translations": ["розкривати", "виявляти", "розкрити", "виявити"]
+    },
+    { "word": "boundary", "translations": ["межа", "кордон"] }
+  ]
+}
